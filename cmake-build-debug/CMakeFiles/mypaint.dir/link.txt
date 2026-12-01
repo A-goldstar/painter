@@ -1,0 +1,1 @@
+/usr/bin/c++    -std=c++11 -g    CMakeFiles/mypaint.dir/mypaint.cpp.o CMakeFiles/mypaint.dir/main.cpp.o CMakeFiles/mypaint.dir/qrc_images.cpp.o CMakeFiles/mypaint.dir/mypaint_automoc.cpp.o  -o mypaint -rdynamic /usr/lib/i386-linux-gnu/libQt5Widgets.so.5.2.1 /usr/lib/i386-linux-gnu/libQt5Gui.so.5.2.1 /usr/lib/i386-linux-gnu/libQt5Core.so.5.2.1 

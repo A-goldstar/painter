@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+c5e191f7c847120c8203c34a9fe6bd87 CMakeFiles/mypaint_automoc
+412858e00e1b1fc0c9cf421bbbb4ac03 CMakeFiles/readerwindow_automoc
+61174802d1faf5b7d6efcae09323514d qrc_images.cpp

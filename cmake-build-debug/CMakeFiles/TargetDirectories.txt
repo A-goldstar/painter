@@ -1,0 +1,4 @@
+/tmp/tmp.f6R150TMr5/MyPaint/cmake-build-debug/CMakeFiles/mypaint.dir
+/tmp/tmp.f6R150TMr5/MyPaint/cmake-build-debug/CMakeFiles/mypaint_automoc.dir
+/tmp/tmp.f6R150TMr5/MyPaint/cmake-build-debug/CMakeFiles/readerwindow.dir
+/tmp/tmp.f6R150TMr5/MyPaint/cmake-build-debug/CMakeFiles/readerwindow_automoc.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++    -std=c++11 -g    CMakeFiles/readerwindow.dir/readerwindow.cpp.o CMakeFiles/readerwindow.dir/readerwindow_automoc.cpp.o  -o readerwindow -rdynamic /usr/lib/i386-linux-gnu/libQt5Widgets.so.5.2.1 /usr/lib/i386-linux-gnu/libQt5Gui.so.5.2.1 /usr/lib/i386-linux-gnu/libQt5Core.so.5.2.1 

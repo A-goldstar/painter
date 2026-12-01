@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /tmp/tmp.f6R150TMr5/MyPaint
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/tmp.f6R150TMr5/MyPaint/cmake-build-debug
